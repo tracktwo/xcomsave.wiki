@@ -6,7 +6,7 @@ I don't know if this wiki is gonna take off at all, but if it does, anybody may 
 Maybe [**@tracktwo**](https://github.com/tracktwo) is gonna hate the idea and lock this down, let's wait and see...  
 
 # Tools
-So far I have used online utilities as opposed to desktop ones.  
+So far I have mostly used online utilities as opposed to desktop ones.  
 I know desktop ones are often better and even these may not be the best out there, just something I used successfully  
 * [**Diff**checker](https://www.diffchecker.com) is suitable even without structural JSON parsing, since **xcom2json** prints output in a line-friendly way.  
 Simple and quick.  
@@ -16,6 +16,8 @@ Also watch out for the actual structure of the output JSON, this tool like to re
 Arrays often end up above their implicit names.  
 * [Code Beautify JSON Viewer](https://codebeautify.org/view/jsonviewer) has a Tree Viewer option, which is useful for inspecting the JSON structure.  
 It numbers the array positions — that may come in handy. But has to parse the structure so it takes a short while to process.  
+* [XCOM ToolBoks](https://www.nexusmods.com/xcom/mods/79) wasn't fully updated for EW. **Do not use it for writing anything unless you play an older version of the game.**  
+It is suitable for read-only parsing of the save files though.  
 
 # XCOM: Enemy Unknown
 
