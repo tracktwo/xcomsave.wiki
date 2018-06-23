@@ -1,7 +1,7 @@
 # First Draft Disclaimer
 I know this isn't much but we gotta start somewhere. Forgive my negligence to the appropriate writing style of wikis for now.  
 To clarify for anyone not used to wikis: the maintainer of this repo is [**@tracktwo**](https://github.com/tracktwo), not me. Don't wanna come off as an impostor.  
-I, [**@Erquint**](https://github.com/Erquint), wrote the first draft of this page here.  
+I, [**@Erquint**](https://github.com/Erquint), just wrote the first draft of this page here.  
 I don't know if this wiki is gonna take off at all, but if it does, anybody may have edited it down the line.  
 Maybe [**@tracktwo**](https://github.com/tracktwo) is gonna hate the idea and lock this down, let's wait and see...  
 
@@ -29,7 +29,7 @@ Both `"name": "aAbilities"` turned out to be red herrings.
 
 `"name": "aUpgrades"`, contained within each soldier profile (`"class_name": "XComStrategyGame.XGStrategySoldier"`) contains the soldiers' abilities or "perks" as it is common to call them.  
 It's an integer array but, as far as I have seen, the values inside are coalesced booleans.  
-I believe this array contains 
+I believe this array contains swatches for all abilities in the game.  
 Of 172 positions, at most 48 (12 per basic 4 classes) can correlate to basic abilities.  
 Once we know which those are — we can respec them by simply setting all of them to `0`(`false`) too since the rank is stored separately.  
 Next step is to figure out array positions for varuous abilities.  
