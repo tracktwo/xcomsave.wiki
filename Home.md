@@ -163,8 +163,8 @@ Here it is with decimal positions only and ingame correlations for basic classes
 | 104     | ePerk_Implant                                    |                         |                            |
 | 105     | ePerk_ChryssalidSpawn                            |                         |                            |
 | 106     | ePerk_BattleFatigue                              |                         |                            |
-| 107     | ePerk_OnlyForGermanModeStrings_ItemRangeBonus    |                         |                            |
-| 108     | ePerk_OnlyForGermanModeStrings_ItemRangePenalty  |                         |                            |
+| 107     | ePerk_OnlyForGermanMode&shy;Strings_ItemRangeBonus    |                         |                            |
+| 108     | ePerk_OnlyForGermanMode&shy;Strings_ItemRangePenalty  |                         |                            |
 | 109     | ePerk_Foundry_Scope                              |                         |                            |
 | 110     | ePerk_Foundry_PistolI                            |                         |                            |
 | 111     | ePerk_Foundry_PistolII                           |                         |                            |
@@ -219,7 +219,7 @@ Here it is with decimal positions only and ingame correlations for basic classes
 | 160     | ePerk_Medal_TerraA                               |                         |                            |
 | 161     | ePerk_Medal_TerraB                               |                         |                            |
 | 162     | ePerk_Dazed                                      |                         |                            |
-| 163     | ePerk_OnlyForGermanModeStrings_AimingAnglesBonus |                         |                            |
+| 163     | ePerk_OnlyForGermanMode&shy;Strings_AimingAnglesBonus |                         |                            |
 | 164     | ePerk_CatchingBreath                             |                         |                            |
 | 165     | ePerk_Foundry_TacticalRigging                    |                         |                            |
 | 166     | ePerk_SeekerStrangle                             |                         |                            |
